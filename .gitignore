@@ -1,0 +1,22 @@
+# Build outputs
+build/
+*.nro
+*.elf
+*.nacp
+*.map
+*.o
+*.d
+
+# Extracted/user-supplied game files & runtime data (NEVER commit!)
+icon.jpg
+megamangg_nx.jpg
+*.apk
+*.gg
+*.nes
+*.rom
+*.bin
+debug.log
+options.txt
+art/
+nes/
+work/
