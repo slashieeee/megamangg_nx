@@ -61,8 +61,7 @@ Requires **Docker** (uses the official `devkitpro/devkita64:latest` image):
 The compiled homebrew binary is output as `megamangg_nx.nro`.
 
 ### Updating When a New APK Releases
-* If a new `MegaMan-ModernDevices.apk` update only changes gameplay, art, shaders, or engine internals without changing JNI signatures or adding new C/NDK/GL imports, you can simply replace the `.apk` on your SD card without updating `megamangg_nx.nro`.
-* If a new APK fails to load, check `debug.log` — any newly imported symbols will be logged as `elf: UNRESOLVED symbol: <name>` and can be added to `source/shims.c`.
+* Untested currently but you should be able to update the project by simply replacing the **Modern Devices** Android APK in the same folder where megamangg_nx.nro resides.
 
 ## AI Disclosure
 This project was developed with the use of Gemini-4-Neon.
