@@ -15,7 +15,7 @@ Instead of emulating Android, `megamangg_nx` loads `lib/arm64-v8a/libmegaman.so`
 * **Hardware GLES 3.0 shaders** — full support for the built-in `brickboyDMG` Game Boy / GBC LCD filters via `switch-mesa`
 * **Native 48 kHz audio** via `audout` (zero resampling)
 * **Nintendo Switch controller layout** (A/B and X/Y mapped to Nintendo labels, plus in-game control rebinding)
-* **Local 2-Player Co-op** following Nintendo Switch's native player order (Controller 1 = Player 1, Controller 2 = Player 2; supports Pro Controllers, Dual Joy-Cons, Handheld, and single sideways Joy-Cons)
+* **Local 2-Player Co-op (tested & working)** following Nintendo Switch's native player order (Controller 1 = Player 1, Controller 2 = Player 2; supports Pro Controllers, Dual Joy-Cons, Handheld, and single sideways Joy-Cons). *Note: Online / Wi-Fi co-op is not implemented yet.*
 * **Optional NES soundtrack import** and **custom PNG art overrides**
 * **Persistent settings** saved automatically to `options.txt`
 
@@ -64,6 +64,7 @@ Controls follow the standard Nintendo layout and can be rebound inside the in-ga
 | **Hold `+` and `-` (1 sec)** | Save options and exit to Homebrew Menu |
 
 ### Local 2-Player Co-op
+* **Tested and working** for local 2-player play. **Online / Wi-Fi co-op is not supported yet.**
 * Controllers follow Nintendo Switch's system player order (**Controller 1 / Handheld** = Player 1, **Controller 2** = Player 2).
 * Set controller order from the Switch HOME menu under **Controllers → Change Grip/Order**.
 
