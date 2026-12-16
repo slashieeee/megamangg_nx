@@ -4,7 +4,7 @@ Native 64-bit (`AArch64`) Nintendo Switch homebrew loader for **Mega Man Regeare
 https://restart-team.itch.io/mega-man-re-geared-up allowing you to play the Modern Android ARM64 version natively on Nintendo Switch running Atmosphere CFW.
 
 
-> **Disclaimer (BYOA / BYOR):** This repository and its Releases provide **only** `megamangg_nx.nro` (the Nintendo Switch loader). It does **not** include the game APK, ROMs, graphics, or any copyrighted assets. You must download the official APK from Restart Team's itch.io page and supply your own legally dumped Game Gear ROM of Mega Man (GG) (USA).
+> **Disclaimer (BYOA / BYOR):** This repository and its Releases provide only `megamangg_nx.nro` (the Nintendo Switch loader). It does not include the game APK, ROMs, graphics, or any copyrighted assets. You must download the official Modern Devices Android APK from Restart Team's itch.io page and supply your own legally dumped Game Gear ROM of Mega Man (GG) (USA).
 
 ---
 
@@ -22,19 +22,14 @@ sd:/switch/megamangg/
 ├── Mega Man (USA).gg              # Your legally dumped 512 KiB Game Gear ROM (any *.gg / *.bin / *.rom matching the Mega Man (Game Gear) USA ROM matching the SHA256 will work)
 ```
 
-4. Launch **`megamangg_nx.nro`** from **Sphaira** or **Homebrew Menu** in **title-takeover (full RAM) mode** (hold `R` while launching a title, or install a forwarder).
+4. Launch **`megamangg_nx.nro`** from Homebrew Menu in title-takeover (full RAM) mode (hold `R` while launching a title, or install a forwarder).
    * Logs are written to `sd:/switch/megamangg/debug.log`.
    * Settings are saved to `sd:/switch/megamangg/options.txt`.
 
-> **ROM Requirement:** The engine requires an uncompressed 512 KiB (`524,288` bytes) dump of **Mega Man (USA) (Game Gear)** with SHA-256:
+> **ROM Requirement:** The engine requires an uncompressed 512 KiB (`524,288` bytes) dump of Mega Man (USA) (Game Gear) with SHA-256:
 > `b313e90469133da5d0d39f683cc098993c3b137458804dd0aafb173eb39cd98a`
-
+placed in the same folder as megamangg_nx.nro
 ---
-
-## Controls
-
-Controls follow the standard Nintendo layout and can be rebound inside the in-game **Options** menu upon launch (for both Player 1 and Player 2).
-
 
 ### Local 2-Player Co-op
 * **Tested and working** for local 2-player play. **Online / Wi-Fi co-op is not supported yet.**
@@ -45,7 +40,7 @@ Controls follow the standard Nintendo layout and can be rebound inside the in-ga
 
 ## Building from Source
 
-Requires **Docker** (uses the official `devkitpro/devkita64:latest` image):
+You will need Docker (uses the official `devkitpro/devkita64:latest` image):
 
 ```bash
 # Standard build
@@ -58,10 +53,10 @@ Requires **Docker** (uses the official `devkitpro/devkita64:latest` image):
 ./build.sh clean
 ```
 
-The compiled homebrew binary is output as `megamangg_nx.nro`.
+The compiled binary will be output as `megamangg_nx.nro`.
 
 ### Updating When a New APK Releases
-* Untested currently but you should be able to update the project by simply replacing the **Modern Devices** Android APK in the same folder where megamangg_nx.nro resides.
+* Untested currently but you should be able to update the project by simply replacing the Modern Devices Android APK in the same folder where megamangg_nx.nro resides.
 
 ## AI Disclosure
 This project was developed with the use of Gemini-4-Neon.
