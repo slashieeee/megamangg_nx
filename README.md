@@ -1,23 +1,10 @@
 # Mega Man Regeared Up — Nintendo Switch Loader (`megamangg_nx`)
 
-Native 64-bit (`AArch64`) Nintendo Switch homebrew loader for **Mega Man Regeared Up** by **Restart Team** (`org.megamangg.port`).
+Native 64-bit (`AArch64`) Nintendo Switch homebrew loader for **Mega Man Regeared Up** by **Restart Team** 
+https://restart-team.itch.io/mega-man-re-geared-up allowing you to play the Modern Android ARM64 version natively on Nintendo Switch running Atmosphere CFW.
 
-Instead of emulating Android, `megamangg_nx` loads `lib/arm64-v8a/libmegaman.so` directly from the official Android APK into Switch memory using `libnx`, translates its Bionic/NDK/JNI calls, and renders natively through `switch-mesa` (OpenGL ES 3.0) and `audout` (48 kHz PCM).
 
-> **Disclaimer (BYOA / BYOR):** This repository and its Releases provide **only** `megamangg_nx.nro` (the Nintendo Switch loader). It does **not** include the game APK, ROMs, graphics, or any copyrighted assets. You must download the official APK from Restart Team's itch.io page and supply your own legally dumped Game Gear ROM.
-
----
-
-## Features
-
-* **Native AArch64 execution** of `lib/arm64-v8a/libmegaman.so` on Horizon OS
-* **Handheld & Docked support** (720p native handheld, hardware-scaled docked)
-* **Hardware GLES 3.0 shaders** — full support for the built-in `brickboyDMG` Game Boy / GBC LCD filters via `switch-mesa`
-* **Native 48 kHz audio** via `audout` (zero resampling)
-* **Nintendo Switch controller layout** (A/B and X/Y mapped to Nintendo labels, plus in-game control rebinding)
-* **Local 2-Player Co-op (tested & working)** following Nintendo Switch's native player order (Controller 1 = Player 1, Controller 2 = Player 2; supports Pro Controllers, Dual Joy-Cons, Handheld, and single sideways Joy-Cons). *Note: Online / Wi-Fi co-op is not implemented yet.*
-* **Optional NES soundtrack import** and **custom PNG art overrides**
-* **Persistent settings** saved automatically to `options.txt`
+> **Disclaimer (BYOA / BYOR):** This repository and its Releases provide **only** `megamangg_nx.nro` (the Nintendo Switch loader). It does **not** include the game APK, ROMs, graphics, or any copyrighted assets. You must download the official APK from Restart Team's itch.io page and supply your own legally dumped Game Gear ROM of Mega Man (GG) (USA).
 
 ---
 
@@ -32,12 +19,7 @@ Instead of emulating Android, `megamangg_nx` loads `lib/arm64-v8a/libmegaman.so`
 sd:/switch/megamangg/
 ├── megamangg_nx.nro               # From the Releases tab
 ├── MegaMan-ModernDevices.apk      # From Restart Team's itch.io page (any *.apk filename works)
-├── Mega Man (USA).gg              # Your legally dumped 512 KiB Game Gear ROM (any *.gg / *.bin / *.rom matching SHA-256)
-├── nes/                           # (Optional) Uncompressed NES ROMs for alternate music
-│   ├── mm2.nes                    # Mega Man 2 (USA).nes
-│   ├── mm4.nes                    # Mega Man 4 (USA).nes
-│   └── mm5.nes                    # Mega Man 5 (USA).nes
-└── art/                           # (Optional) PNG overrides matching assets/graficos/ paths
+├── Mega Man (USA).gg              # Your legally dumped 512 KiB Game Gear ROM (any *.gg / *.bin / *.rom matching the Mega Man (Game Gear) USA ROM matching the SHA256 will work)
 ```
 
 4. Launch **`megamangg_nx.nro`** from **Sphaira** or **Homebrew Menu** in **title-takeover (full RAM) mode** (hold `R` while launching a title, or install a forwarder).
@@ -51,7 +33,7 @@ sd:/switch/megamangg/
 
 ## Controls
 
-Controls follow the standard Nintendo layout and can be rebound inside the in-game **Options** menu (for both Player 1 and Player 2):
+Controls follow the standard Nintendo layout and can be rebound inside the in-game **Options** menu upon launch (for both Player 1 and Player 2).
 
 
 ### Local 2-Player Co-op
@@ -90,3 +72,4 @@ This project was developed with the use of Gemini-4-Neon.
 ## Credits & Acknowledgments
 * **Restart Team** — creators of [Mega Man Regeared Up](https://restart-team.itch.io/mega-man-re-geared-up)
 * **devkitPro** & **switchbrew** (`devkitA64`, `libnx`, `switch-mesa`)
+* **Google** - Gemini-4-Neon
