@@ -53,15 +53,6 @@ sd:/switch/megamangg/
 
 Controls follow the standard Nintendo layout and can be rebound inside the in-game **Options** menu (for both Player 1 and Player 2):
 
-| Switch Input | Action |
-| :--- | :--- |
-| **D-Pad / Left Stick** | Move / Navigate menus |
-| **A / B / X / Y** | Jump / Shoot / Special (Nintendo layout; rebindable) |
-| **L / R / SL / SR / ZL / ZR** | Weapon cycle / shoulder actions |
-| **`+` (Plus)** | Start / Pause |
-| **`-` (Minus)** | Open / close Options menu |
-| **Touchscreen** | Scroll Options menu (handheld) |
-| **Hold `+` and `-` (1 sec)** | Save options and exit to Homebrew Menu |
 
 ### Local 2-Player Co-op
 * **Tested and working** for local 2-player play. **Online / Wi-Fi co-op is not supported yet.**
