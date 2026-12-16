@@ -82,6 +82,9 @@ The compiled homebrew binary is output as `megamangg_nx.nro`.
 * If a new `MegaMan-ModernDevices.apk` update only changes gameplay, art, shaders, or engine internals without changing JNI signatures or adding new C/NDK/GL imports, you can simply replace the `.apk` on your SD card without updating `megamangg_nx.nro`.
 * If a new APK fails to load, check `debug.log` — any newly imported symbols will be logged as `elf: UNRESOLVED symbol: <name>` and can be added to `source/shims.c`.
 
+## AI Disclosure
+This project was developed with the use of Gemini-4-Neon.
+
 ---
 
 ## Credits & Acknowledgments
